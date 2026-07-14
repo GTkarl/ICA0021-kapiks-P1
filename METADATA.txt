@@ -1,0 +1,25 @@
+### METADATA.txt (kohustuslik mall — tudeng täidab)
+```text
+# METADATA — kohustuslik
+Author: Karl Kevin Piksööt
+StudentID: 260658IAAB
+Email: kapiks@taltech.ee
+Assignment: P1
+RepoCommit: <commit-hash, mida esitamisel kasutati>
+Version: 0.5.0
+AI_assistance: jah
+AI_model: GPT-5.3-Codex (kasutatud dokumentatsiooni, README, metadata ja koodi kommentaari tegemine uuenduste koostamiseks)
+Created: 2026-03-16
+HowToRun:
+1) src/zipper.py --source <directory_to_zip>
+2) (optional) src/zipper.py --source <directory_to_zip> --name <zip_name>
+3) (dry-run) src/zipper.py --source <directory_to_zip> --dry-run
+
+Notes:
+- Kui <source>/zip.ignore on olemas, kasutatakse selle filtreid.
+- Kui zip.ignore puudub küsitakse kas luua zip.ignore.
+- Kasutaja saab filtrite loomise vahele jätta (skip).
+- `--dry-run` ei loo ZIP faili, vaid näitab mitu faili lisataks/vahele jäetaks.
+
+AI PROMPT.
+Lisa koodi kommentaarid ning täida readme,metadata vastavalt vajatustele.
